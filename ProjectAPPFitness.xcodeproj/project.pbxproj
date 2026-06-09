@@ -1,0 +1,766 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0F25B4E02FCF06A500F10391 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4DF2FCF06A500F10391 /* FirebaseAnalytics */; };
+		0F25B4E22FCF06A500F10391 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4E12FCF06A500F10391 /* FirebaseAuth */; };
+		0F25B4E42FCF06A500F10391 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4E32FCF06A500F10391 /* FirebaseDatabase */; };
+		0F25B4E62FCF06A500F10391 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4E52FCF06A500F10391 /* FirebaseFirestore */; };
+		0F25B4E82FCF06A500F10391 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4E72FCF06A500F10391 /* FirebaseFunctions */; };
+		0F25B4EA2FCF06A500F10391 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4E92FCF06A500F10391 /* FirebaseMessaging */; };
+		0F25B4EC2FCF06A500F10391 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4EB2FCF06A500F10391 /* FirebaseStorage */; };
+		0F25B4EF2FCF074600F10391 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4EE2FCF074600F10391 /* GoogleSignIn */; };
+		0F25B4F12FCF074600F10391 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 0F25B4F02FCF074600F10391 /* GoogleSignInSwift */; };
+		0F5B9D3A2FD101D8000F7E1A /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0F5B9CF72FD101D6000F7E1A /* Preview Assets.xcassets */; };
+		0F5B9D3B2FD101D8000F7E1A /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9CFA2FD101D7000F7E1A /* Color+Theme.swift */; };
+		0F5B9D3C2FD101D8000F7E1A /* View+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9CFB2FD101D7000F7E1A /* View+Extensions.swift */; };
+		0F5B9D3D2FD101D8000F7E1A /* WorkoutSchedule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9CFD2FD101D7000F7E1A /* WorkoutSchedule.swift */; };
+		0F5B9D3E2FD101D8000F7E1A /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9CFE2FD101D7000F7E1A /* UserProfile.swift */; };
+		0F5B9D3F2FD101D8000F7E1A /* ExerciseCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9CFF2FD101D7000F7E1A /* ExerciseCatalog.swift */; };
+		0F5B9D402FD101D8000F7E1A /* WorkoutPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D002FD101D7000F7E1A /* WorkoutPlan.swift */; };
+		0F5B9D412FD101D8000F7E1A /* WorkoutTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D012FD101D7000F7E1A /* WorkoutTemplate.swift */; };
+		0F5B9D422FD101D8000F7E1A /* ExerciseSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D022FD101D7000F7E1A /* ExerciseSession.swift */; };
+		0F5B9D432FD101D8000F7E1A /* ProjectAPPFitnessApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D032FD101D7000F7E1A /* ProjectAPPFitnessApp.swift */; };
+		0F5B9D442FD101D8000F7E1A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0F5B9D042FD101D7000F7E1A /* Assets.xcassets */; };
+		0F5B9D452FD101D8000F7E1A /* CameraViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D062FD101D7000F7E1A /* CameraViewModel.swift */; };
+		0F5B9D462FD101D8000F7E1A /* DashboardViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D072FD101D7000F7E1A /* DashboardViewModel.swift */; };
+		0F5B9D472FD101D8000F7E1A /* WorkoutViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D082FD101D7000F7E1A /* WorkoutViewModel.swift */; };
+		0F5B9D482FD101D8000F7E1A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D092FD101D7000F7E1A /* ContentView.swift */; };
+		0F5B9D492FD101D8000F7E1A /* DummyDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D0B2FD101D8000F7E1A /* DummyDataService.swift */; };
+		0F5B9D4A2FD101D8000F7E1A /* PoseDetectionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D0C2FD101D8000F7E1A /* PoseDetectionService.swift */; };
+		0F5B9D4B2FD101D8000F7E1A /* ExerciseCatalogService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D0D2FD101D8000F7E1A /* ExerciseCatalogService.swift */; };
+		0F5B9D4C2FD101D8000F7E1A /* ExerciseClassifierService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D0E2FD101D8000F7E1A /* ExerciseClassifierService.swift */; };
+		0F5B9D4E2FD101D8000F7E1A /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D102FD101D8000F7E1A /* NotificationService.swift */; };
+		0F5B9D4F2FD101D8000F7E1A /* GroqService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D112FD101D8000F7E1A /* GroqService.swift */; };
+		0F5B9D502FD101D8000F7E1A /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D122FD101D8000F7E1A /* AuthService.swift */; };
+		0F5B9D512FD101D8000F7E1A /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D132FD101D8000F7E1A /* HealthKitService.swift */; };
+		0F5B9D522FD101D8000F7E1A /* CameraService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D142FD101D8000F7E1A /* CameraService.swift */; };
+		0F5B9D532FD101D8000F7E1A /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 0F5B9D152FD101D8000F7E1A /* GoogleService-Info.plist */; };
+		0F5B9D552FD101D8000F7E1A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0F5B9D182FD101D8000F7E1A /* PrivacyInfo.xcprivacy */; };
+		0F5B9D562FD101D8000F7E1A /* WorkoutEntryDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D1B2FD101D8000F7E1A /* WorkoutEntryDetailSheet.swift */; };
+		0F5B9D572FD101D8000F7E1A /* AddWorkoutSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D1C2FD101D8000F7E1A /* AddWorkoutSheet.swift */; };
+		0F5B9D582FD101D8000F7E1A /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D1D2FD101D8000F7E1A /* CalendarView.swift */; };
+		0F5B9D592FD101D8000F7E1A /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D1F2FD101D8000F7E1A /* RootView.swift */; };
+		0F5B9D5A2FD101D8000F7E1A /* AuthView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D202FD101D8000F7E1A /* AuthView.swift */; };
+		0F5B9D5B2FD101D8000F7E1A /* PoseOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D222FD101D8000F7E1A /* PoseOverlayView.swift */; };
+		0F5B9D5C2FD101D8000F7E1A /* CameraPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D232FD101D8000F7E1A /* CameraPreviewView.swift */; };
+		0F5B9D5D2FD101D8000F7E1A /* SessionSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D242FD101D8000F7E1A /* SessionSummaryView.swift */; };
+		0F5B9D5E2FD101D8000F7E1A /* CameraView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D252FD101D8000F7E1A /* CameraView.swift */; };
+		0F5B9D5F2FD101D8000F7E1A /* FeedbackOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D262FD101D8000F7E1A /* FeedbackOverlayView.swift */; };
+		0F5B9D602FD101D8000F7E1A /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D282FD101D8000F7E1A /* EmptyStateView.swift */; };
+		0F5B9D612FD101D8000F7E1A /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D2A2FD101D8000F7E1A /* DashboardView.swift */; };
+		0F5B9D622FD101D8000F7E1A /* ActiveEnergyCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D2B2FD101D8000F7E1A /* ActiveEnergyCard.swift */; };
+		0F5B9D632FD101D8000F7E1A /* CalorieRingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D2C2FD101D8000F7E1A /* CalorieRingView.swift */; };
+		0F5B9D642FD101D8000F7E1A /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D2E2FD101D8000F7E1A /* ProfileView.swift */; };
+		0F5B9D652FD101D8000F7E1A /* SessionHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D2F2FD101D8000F7E1A /* SessionHistoryView.swift */; };
+		0F5B9D662FD101D8000F7E1A /* AIRecommendationSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D312FD101D8000F7E1A /* AIRecommendationSheet.swift */; };
+		0F5B9D672FD101D8000F7E1A /* ExerciseCatalogSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D322FD101D8000F7E1A /* ExerciseCatalogSheet.swift */; };
+		0F5B9D682FD101D8000F7E1A /* AICoachChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D332FD101D8000F7E1A /* AICoachChatView.swift */; };
+		0F5B9D692FD101D8000F7E1A /* WorkoutTemplateSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D342FD101D8000F7E1A /* WorkoutTemplateSheet.swift */; };
+		0F5B9D6A2FD101D8000F7E1A /* WorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D352FD101D8000F7E1A /* WorkoutView.swift */; };
+		0F5B9D6B2FD101D8000F7E1A /* WorkoutRecommendationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D362FD101D8000F7E1A /* WorkoutRecommendationView.swift */; };
+		0F5B9D6C2FD101D8000F7E1A /* WorkoutCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D372FD101D8000F7E1A /* WorkoutCard.swift */; };
+		0F5B9D6D2FD101D8000F7E1A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F5B9D392FD101D8000F7E1A /* OnboardingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0F01E1DE2FAC3AF1000D4F1B /* ProjectAPPFitness.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProjectAPPFitness.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0F5B9CF72FD101D6000F7E1A /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		0F5B9CF82FD101D6000F7E1A /* ProjectAPPFitness.entitlements */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.entitlements; path = ProjectAPPFitness.entitlements; sourceTree = "<group>"; };
+		0F5B9CFA2FD101D7000F7E1A /* Color+Theme.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		0F5B9CFB2FD101D7000F7E1A /* View+Extensions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "View+Extensions.swift"; sourceTree = "<group>"; };
+		0F5B9CFD2FD101D7000F7E1A /* WorkoutSchedule.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutSchedule.swift; sourceTree = "<group>"; };
+		0F5B9CFE2FD101D7000F7E1A /* UserProfile.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		0F5B9CFF2FD101D7000F7E1A /* ExerciseCatalog.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ExerciseCatalog.swift; sourceTree = "<group>"; };
+		0F5B9D002FD101D7000F7E1A /* WorkoutPlan.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutPlan.swift; sourceTree = "<group>"; };
+		0F5B9D012FD101D7000F7E1A /* WorkoutTemplate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutTemplate.swift; sourceTree = "<group>"; };
+		0F5B9D022FD101D7000F7E1A /* ExerciseSession.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ExerciseSession.swift; sourceTree = "<group>"; };
+		0F5B9D032FD101D7000F7E1A /* ProjectAPPFitnessApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProjectAPPFitnessApp.swift; sourceTree = "<group>"; };
+		0F5B9D042FD101D7000F7E1A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		0F5B9D062FD101D7000F7E1A /* CameraViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CameraViewModel.swift; sourceTree = "<group>"; };
+		0F5B9D072FD101D7000F7E1A /* DashboardViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DashboardViewModel.swift; sourceTree = "<group>"; };
+		0F5B9D082FD101D7000F7E1A /* WorkoutViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutViewModel.swift; sourceTree = "<group>"; };
+		0F5B9D092FD101D7000F7E1A /* ContentView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		0F5B9D0B2FD101D8000F7E1A /* DummyDataService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DummyDataService.swift; sourceTree = "<group>"; };
+		0F5B9D0C2FD101D8000F7E1A /* PoseDetectionService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PoseDetectionService.swift; sourceTree = "<group>"; };
+		0F5B9D0D2FD101D8000F7E1A /* ExerciseCatalogService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ExerciseCatalogService.swift; sourceTree = "<group>"; };
+		0F5B9D0E2FD101D8000F7E1A /* ExerciseClassifierService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ExerciseClassifierService.swift; sourceTree = "<group>"; };
+		0F5B9D0F2FD101D8000F7E1A /* QuickPoseService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = QuickPoseService.swift; sourceTree = "<group>"; };
+		0F5B9D102FD101D8000F7E1A /* NotificationService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		0F5B9D112FD101D8000F7E1A /* GroqService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = GroqService.swift; sourceTree = "<group>"; };
+		0F5B9D122FD101D8000F7E1A /* AuthService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		0F5B9D132FD101D8000F7E1A /* HealthKitService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		0F5B9D142FD101D8000F7E1A /* CameraService.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CameraService.swift; sourceTree = "<group>"; };
+		0F5B9D152FD101D8000F7E1A /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		0F5B9D162FD101D8000F7E1A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		0F5B9D182FD101D8000F7E1A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		0F5B9D1B2FD101D8000F7E1A /* WorkoutEntryDetailSheet.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutEntryDetailSheet.swift; sourceTree = "<group>"; };
+		0F5B9D1C2FD101D8000F7E1A /* AddWorkoutSheet.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AddWorkoutSheet.swift; sourceTree = "<group>"; };
+		0F5B9D1D2FD101D8000F7E1A /* CalendarView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		0F5B9D1F2FD101D8000F7E1A /* RootView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		0F5B9D202FD101D8000F7E1A /* AuthView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AuthView.swift; sourceTree = "<group>"; };
+		0F5B9D222FD101D8000F7E1A /* PoseOverlayView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PoseOverlayView.swift; sourceTree = "<group>"; };
+		0F5B9D232FD101D8000F7E1A /* CameraPreviewView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CameraPreviewView.swift; sourceTree = "<group>"; };
+		0F5B9D242FD101D8000F7E1A /* SessionSummaryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SessionSummaryView.swift; sourceTree = "<group>"; };
+		0F5B9D252FD101D8000F7E1A /* CameraView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CameraView.swift; sourceTree = "<group>"; };
+		0F5B9D262FD101D8000F7E1A /* FeedbackOverlayView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FeedbackOverlayView.swift; sourceTree = "<group>"; };
+		0F5B9D282FD101D8000F7E1A /* EmptyStateView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		0F5B9D2A2FD101D8000F7E1A /* DashboardView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		0F5B9D2B2FD101D8000F7E1A /* ActiveEnergyCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ActiveEnergyCard.swift; sourceTree = "<group>"; };
+		0F5B9D2C2FD101D8000F7E1A /* CalorieRingView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CalorieRingView.swift; sourceTree = "<group>"; };
+		0F5B9D2E2FD101D8000F7E1A /* ProfileView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		0F5B9D2F2FD101D8000F7E1A /* SessionHistoryView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SessionHistoryView.swift; sourceTree = "<group>"; };
+		0F5B9D312FD101D8000F7E1A /* AIRecommendationSheet.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AIRecommendationSheet.swift; sourceTree = "<group>"; };
+		0F5B9D322FD101D8000F7E1A /* ExerciseCatalogSheet.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ExerciseCatalogSheet.swift; sourceTree = "<group>"; };
+		0F5B9D332FD101D8000F7E1A /* AICoachChatView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AICoachChatView.swift; sourceTree = "<group>"; };
+		0F5B9D342FD101D8000F7E1A /* WorkoutTemplateSheet.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutTemplateSheet.swift; sourceTree = "<group>"; };
+		0F5B9D352FD101D8000F7E1A /* WorkoutView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutView.swift; sourceTree = "<group>"; };
+		0F5B9D362FD101D8000F7E1A /* WorkoutRecommendationView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutRecommendationView.swift; sourceTree = "<group>"; };
+		0F5B9D372FD101D8000F7E1A /* WorkoutCard.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WorkoutCard.swift; sourceTree = "<group>"; };
+		0F5B9D392FD101D8000F7E1A /* OnboardingView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0F01E1DB2FAC3AF1000D4F1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F25B4F12FCF074600F10391 /* GoogleSignInSwift in Frameworks */,
+				0F25B4EA2FCF06A500F10391 /* FirebaseMessaging in Frameworks */,
+				0F25B4EF2FCF074600F10391 /* GoogleSignIn in Frameworks */,
+				0F25B4E42FCF06A500F10391 /* FirebaseDatabase in Frameworks */,
+				0F25B4E62FCF06A500F10391 /* FirebaseFirestore in Frameworks */,
+				0F25B4E82FCF06A500F10391 /* FirebaseFunctions in Frameworks */,
+				0F25B4EC2FCF06A500F10391 /* FirebaseStorage in Frameworks */,
+				0F25B4E02FCF06A500F10391 /* FirebaseAnalytics in Frameworks */,
+				0F25B4E22FCF06A500F10391 /* FirebaseAuth in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0F01E1D52FAC3AF1000D4F1B = {
+			isa = PBXGroup;
+			children = (
+				0F01E1E02FAC3AF1000D4F1B /* ProjectAPPFitness */,
+				0F01E1DF2FAC3AF1000D4F1B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0F01E1DF2FAC3AF1000D4F1B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0F01E1DE2FAC3AF1000D4F1B /* ProjectAPPFitness.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0F01E1E02FAC3AF1000D4F1B /* ProjectAPPFitness */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D042FD101D7000F7E1A /* Assets.xcassets */,
+				0F5B9D092FD101D7000F7E1A /* ContentView.swift */,
+				0F5B9CF92FD101D7000F7E1A /* Extensions */,
+				0F5B9D152FD101D8000F7E1A /* GoogleService-Info.plist */,
+				0F5B9D162FD101D8000F7E1A /* Info.plist */,
+				0F5B9CFC2FD101D7000F7E1A /* Models */,
+				0F5B9CF62FD101D6000F7E1A /* Preview Content */,
+				0F5B9CF82FD101D6000F7E1A /* ProjectAPPFitness.entitlements */,
+				0F5B9D032FD101D7000F7E1A /* ProjectAPPFitnessApp.swift */,
+				0F5B9D172FD101D8000F7E1A /* Resources */,
+				0F5B9D0A2FD101D8000F7E1A /* Services */,
+				0F5B9D052FD101D7000F7E1A /* ViewModels */,
+				0F5B9D192FD101D8000F7E1A /* Views */,
+			);
+			path = ProjectAPPFitness;
+			sourceTree = "<group>";
+		};
+		0F5B9CF62FD101D6000F7E1A /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9CF72FD101D6000F7E1A /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		0F5B9CF92FD101D7000F7E1A /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9CFA2FD101D7000F7E1A /* Color+Theme.swift */,
+				0F5B9CFB2FD101D7000F7E1A /* View+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		0F5B9CFC2FD101D7000F7E1A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9CFD2FD101D7000F7E1A /* WorkoutSchedule.swift */,
+				0F5B9CFE2FD101D7000F7E1A /* UserProfile.swift */,
+				0F5B9CFF2FD101D7000F7E1A /* ExerciseCatalog.swift */,
+				0F5B9D002FD101D7000F7E1A /* WorkoutPlan.swift */,
+				0F5B9D012FD101D7000F7E1A /* WorkoutTemplate.swift */,
+				0F5B9D022FD101D7000F7E1A /* ExerciseSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0F5B9D052FD101D7000F7E1A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D062FD101D7000F7E1A /* CameraViewModel.swift */,
+				0F5B9D072FD101D7000F7E1A /* DashboardViewModel.swift */,
+				0F5B9D082FD101D7000F7E1A /* WorkoutViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		0F5B9D0A2FD101D8000F7E1A /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D0B2FD101D8000F7E1A /* DummyDataService.swift */,
+				0F5B9D0C2FD101D8000F7E1A /* PoseDetectionService.swift */,
+				0F5B9D0D2FD101D8000F7E1A /* ExerciseCatalogService.swift */,
+				0F5B9D0E2FD101D8000F7E1A /* ExerciseClassifierService.swift */,
+				0F5B9D0F2FD101D8000F7E1A /* QuickPoseService.swift */,
+				0F5B9D102FD101D8000F7E1A /* NotificationService.swift */,
+				0F5B9D112FD101D8000F7E1A /* GroqService.swift */,
+				0F5B9D122FD101D8000F7E1A /* AuthService.swift */,
+				0F5B9D132FD101D8000F7E1A /* HealthKitService.swift */,
+				0F5B9D142FD101D8000F7E1A /* CameraService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		0F5B9D172FD101D8000F7E1A /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D182FD101D8000F7E1A /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		0F5B9D192FD101D8000F7E1A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D1A2FD101D8000F7E1A /* Calendar */,
+				0F5B9D1E2FD101D8000F7E1A /* Auth */,
+				0F5B9D212FD101D8000F7E1A /* Camera */,
+				0F5B9D272FD101D8000F7E1A /* Shared */,
+				0F5B9D292FD101D8000F7E1A /* Dashboard */,
+				0F5B9D2D2FD101D8000F7E1A /* Profile */,
+				0F5B9D302FD101D8000F7E1A /* Workout */,
+				0F5B9D382FD101D8000F7E1A /* Onboarding */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		0F5B9D1A2FD101D8000F7E1A /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D1B2FD101D8000F7E1A /* WorkoutEntryDetailSheet.swift */,
+				0F5B9D1C2FD101D8000F7E1A /* AddWorkoutSheet.swift */,
+				0F5B9D1D2FD101D8000F7E1A /* CalendarView.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+		0F5B9D1E2FD101D8000F7E1A /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D1F2FD101D8000F7E1A /* RootView.swift */,
+				0F5B9D202FD101D8000F7E1A /* AuthView.swift */,
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		0F5B9D212FD101D8000F7E1A /* Camera */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D222FD101D8000F7E1A /* PoseOverlayView.swift */,
+				0F5B9D232FD101D8000F7E1A /* CameraPreviewView.swift */,
+				0F5B9D242FD101D8000F7E1A /* SessionSummaryView.swift */,
+				0F5B9D252FD101D8000F7E1A /* CameraView.swift */,
+				0F5B9D262FD101D8000F7E1A /* FeedbackOverlayView.swift */,
+			);
+			path = Camera;
+			sourceTree = "<group>";
+		};
+		0F5B9D272FD101D8000F7E1A /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D282FD101D8000F7E1A /* EmptyStateView.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		0F5B9D292FD101D8000F7E1A /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D2A2FD101D8000F7E1A /* DashboardView.swift */,
+				0F5B9D2B2FD101D8000F7E1A /* ActiveEnergyCard.swift */,
+				0F5B9D2C2FD101D8000F7E1A /* CalorieRingView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		0F5B9D2D2FD101D8000F7E1A /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D2E2FD101D8000F7E1A /* ProfileView.swift */,
+				0F5B9D2F2FD101D8000F7E1A /* SessionHistoryView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		0F5B9D302FD101D8000F7E1A /* Workout */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D312FD101D8000F7E1A /* AIRecommendationSheet.swift */,
+				0F5B9D322FD101D8000F7E1A /* ExerciseCatalogSheet.swift */,
+				0F5B9D332FD101D8000F7E1A /* AICoachChatView.swift */,
+				0F5B9D342FD101D8000F7E1A /* WorkoutTemplateSheet.swift */,
+				0F5B9D352FD101D8000F7E1A /* WorkoutView.swift */,
+				0F5B9D362FD101D8000F7E1A /* WorkoutRecommendationView.swift */,
+				0F5B9D372FD101D8000F7E1A /* WorkoutCard.swift */,
+			);
+			path = Workout;
+			sourceTree = "<group>";
+		};
+		0F5B9D382FD101D8000F7E1A /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				0F5B9D392FD101D8000F7E1A /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0F01E1DD2FAC3AF1000D4F1B /* ProjectAPPFitness */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0F01E1EC2FAC3AF4000D4F1B /* Build configuration list for PBXNativeTarget "ProjectAPPFitness" */;
+			buildPhases = (
+				0F01E1DA2FAC3AF1000D4F1B /* Sources */,
+				0F01E1DB2FAC3AF1000D4F1B /* Frameworks */,
+				0F01E1DC2FAC3AF1000D4F1B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ProjectAPPFitness;
+			packageProductDependencies = (
+				0F25B4DF2FCF06A500F10391 /* FirebaseAnalytics */,
+				0F25B4E12FCF06A500F10391 /* FirebaseAuth */,
+				0F25B4E32FCF06A500F10391 /* FirebaseDatabase */,
+				0F25B4E52FCF06A500F10391 /* FirebaseFirestore */,
+				0F25B4E72FCF06A500F10391 /* FirebaseFunctions */,
+				0F25B4E92FCF06A500F10391 /* FirebaseMessaging */,
+				0F25B4EB2FCF06A500F10391 /* FirebaseStorage */,
+				0F25B4EE2FCF074600F10391 /* GoogleSignIn */,
+				0F25B4F02FCF074600F10391 /* GoogleSignInSwift */,
+			);
+			productName = ProjectAPPFitness;
+			productReference = 0F01E1DE2FAC3AF1000D4F1B /* ProjectAPPFitness.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0F01E1D62FAC3AF1000D4F1B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0F01E1DD2FAC3AF1000D4F1B = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+				};
+			};
+			buildConfigurationList = 0F01E1D92FAC3AF1000D4F1B /* Build configuration list for PBXProject "ProjectAPPFitness" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0F01E1D52FAC3AF1000D4F1B;
+			packageReferences = (
+				0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				0F25B4ED2FCF074600F10391 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
+			productRefGroup = 0F01E1DF2FAC3AF1000D4F1B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0F01E1DD2FAC3AF1000D4F1B /* ProjectAPPFitness */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0F01E1DC2FAC3AF1000D4F1B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F5B9D552FD101D8000F7E1A /* PrivacyInfo.xcprivacy in Resources */,
+				0F5B9D3A2FD101D8000F7E1A /* Preview Assets.xcassets in Resources */,
+				0F5B9D442FD101D8000F7E1A /* Assets.xcassets in Resources */,
+				0F5B9D532FD101D8000F7E1A /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0F01E1DA2FAC3AF1000D4F1B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0F5B9D3E2FD101D8000F7E1A /* UserProfile.swift in Sources */,
+				0F5B9D512FD101D8000F7E1A /* HealthKitService.swift in Sources */,
+				0F5B9D522FD101D8000F7E1A /* CameraService.swift in Sources */,
+				0F5B9D412FD101D8000F7E1A /* WorkoutTemplate.swift in Sources */,
+				0F5B9D4A2FD101D8000F7E1A /* PoseDetectionService.swift in Sources */,
+				0F5B9D632FD101D8000F7E1A /* CalorieRingView.swift in Sources */,
+				0F5B9D5B2FD101D8000F7E1A /* PoseOverlayView.swift in Sources */,
+				0F5B9D612FD101D8000F7E1A /* DashboardView.swift in Sources */,
+				0F5B9D682FD101D8000F7E1A /* AICoachChatView.swift in Sources */,
+				0F5B9D6D2FD101D8000F7E1A /* OnboardingView.swift in Sources */,
+				0F5B9D3C2FD101D8000F7E1A /* View+Extensions.swift in Sources */,
+				0F5B9D662FD101D8000F7E1A /* AIRecommendationSheet.swift in Sources */,
+				0F5B9D472FD101D8000F7E1A /* WorkoutViewModel.swift in Sources */,
+				0F5B9D452FD101D8000F7E1A /* CameraViewModel.swift in Sources */,
+				0F5B9D692FD101D8000F7E1A /* WorkoutTemplateSheet.swift in Sources */,
+				0F5B9D6A2FD101D8000F7E1A /* WorkoutView.swift in Sources */,
+				0F5B9D4B2FD101D8000F7E1A /* ExerciseCatalogService.swift in Sources */,
+				0F5B9D562FD101D8000F7E1A /* WorkoutEntryDetailSheet.swift in Sources */,
+				0F5B9D422FD101D8000F7E1A /* ExerciseSession.swift in Sources */,
+				0F5B9D5E2FD101D8000F7E1A /* CameraView.swift in Sources */,
+				0F5B9D652FD101D8000F7E1A /* SessionHistoryView.swift in Sources */,
+				0F5B9D432FD101D8000F7E1A /* ProjectAPPFitnessApp.swift in Sources */,
+				0F5B9D502FD101D8000F7E1A /* AuthService.swift in Sources */,
+				0F5B9D5D2FD101D8000F7E1A /* SessionSummaryView.swift in Sources */,
+				0F5B9D5F2FD101D8000F7E1A /* FeedbackOverlayView.swift in Sources */,
+				0F5B9D592FD101D8000F7E1A /* RootView.swift in Sources */,
+				0F5B9D482FD101D8000F7E1A /* ContentView.swift in Sources */,
+				0F5B9D672FD101D8000F7E1A /* ExerciseCatalogSheet.swift in Sources */,
+				0F5B9D642FD101D8000F7E1A /* ProfileView.swift in Sources */,
+				0F5B9D3D2FD101D8000F7E1A /* WorkoutSchedule.swift in Sources */,
+				0F5B9D622FD101D8000F7E1A /* ActiveEnergyCard.swift in Sources */,
+				0F5B9D5C2FD101D8000F7E1A /* CameraPreviewView.swift in Sources */,
+				0F5B9D4F2FD101D8000F7E1A /* GroqService.swift in Sources */,
+				0F5B9D4E2FD101D8000F7E1A /* NotificationService.swift in Sources */,
+				0F5B9D3F2FD101D8000F7E1A /* ExerciseCatalog.swift in Sources */,
+				0F5B9D3B2FD101D8000F7E1A /* Color+Theme.swift in Sources */,
+				0F5B9D582FD101D8000F7E1A /* CalendarView.swift in Sources */,
+				0F5B9D572FD101D8000F7E1A /* AddWorkoutSheet.swift in Sources */,
+				0F5B9D6B2FD101D8000F7E1A /* WorkoutRecommendationView.swift in Sources */,
+				0F5B9D4C2FD101D8000F7E1A /* ExerciseClassifierService.swift in Sources */,
+				0F5B9D6C2FD101D8000F7E1A /* WorkoutCard.swift in Sources */,
+				0F5B9D602FD101D8000F7E1A /* EmptyStateView.swift in Sources */,
+				0F5B9D492FD101D8000F7E1A /* DummyDataService.swift in Sources */,
+				0F5B9D402FD101D8000F7E1A /* WorkoutPlan.swift in Sources */,
+				0F5B9D462FD101D8000F7E1A /* DashboardViewModel.swift in Sources */,
+				0F5B9D5A2FD101D8000F7E1A /* AuthView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0F01E1EA2FAC3AF4000D4F1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		0F01E1EB2FAC3AF4000D4F1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0F01E1ED2FAC3AF4000D4F1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ProjectAPPFitness/ProjectAPPFitness.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ProjectAPPFitness/Preview Content\"";
+				DEVELOPMENT_TEAM = CT956VYJQ9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ProjectAPPFitness/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FitSphere;
+				INFOPLIST_KEY_NSCameraUsageDescription = "FitSphere uses the camera to analyze your exercise form in real time.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "FitSphere reads your activity data to display calorie and step progress.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "FitSphere may write workout data to Apple Health.";
+				INFOPLIST_KEY_NSUserNotificationUsageDescription = "FitSphere uses notifications to remind you about your scheduled workouts.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = njxzc.edu.cn.ProjectAPPFitness;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0F01E1EE2FAC3AF4000D4F1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ProjectAPPFitness/ProjectAPPFitness.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"ProjectAPPFitness/Preview Content\"";
+				DEVELOPMENT_TEAM = CT956VYJQ9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ProjectAPPFitness/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = FitSphere;
+				INFOPLIST_KEY_NSCameraUsageDescription = "FitSphere uses the camera to analyze your exercise form in real time.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "FitSphere reads your activity data to display calorie and step progress.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "FitSphere may write workout data to Apple Health.";
+				INFOPLIST_KEY_NSUserNotificationUsageDescription = "FitSphere uses notifications to remind you about your scheduled workouts.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = njxzc.edu.cn.ProjectAPPFitness;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0F01E1D92FAC3AF1000D4F1B /* Build configuration list for PBXProject "ProjectAPPFitness" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F01E1EA2FAC3AF4000D4F1B /* Debug */,
+				0F01E1EB2FAC3AF4000D4F1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0F01E1EC2FAC3AF4000D4F1B /* Build configuration list for PBXNativeTarget "ProjectAPPFitness" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F01E1ED2FAC3AF4000D4F1B /* Debug */,
+				0F01E1EE2FAC3AF4000D4F1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.0.0;
+			};
+		};
+		0F25B4ED2FCF074600F10391 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0F25B4DF2FCF06A500F10391 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		0F25B4E12FCF06A500F10391 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		0F25B4E32FCF06A500F10391 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		0F25B4E52FCF06A500F10391 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		0F25B4E72FCF06A500F10391 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		0F25B4E92FCF06A500F10391 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		0F25B4EB2FCF06A500F10391 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4DE2FCF06A500F10391 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		0F25B4EE2FCF074600F10391 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4ED2FCF074600F10391 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		0F25B4F02FCF074600F10391 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0F25B4ED2FCF074600F10391 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 0F01E1D62FAC3AF1000D4F1B /* Project object */;
+}
